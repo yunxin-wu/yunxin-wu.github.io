@@ -5,6 +5,7 @@ author_profile: false
 ---
 
 Here are some of my class notes and class projects. I usually take notes by hand, and I turn them into LaTeX and upload them when I have the time.
+{: .page-intro}
 
 ## Lecture Notes
 
