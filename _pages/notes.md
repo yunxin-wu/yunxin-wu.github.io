@@ -1,14 +1,14 @@
 ---
 title: "Notes"
 permalink: /notes/
-author_profile: true
+author_profile: false
 ---
 
 Here are some of my class notes and class projects. I usually take notes by hand, and I turn them into LaTeX and upload them when I have the time.
 
 ## Lecture Notes
 
-**[Macroeconomics: Economic Growth](/files/macro-growth-notes.pdf)**  
+**[Macroeconomics: Economic Growth](/files/macro-growth-notes.pdf.pdf)**  
 *First-semester macroeconomics, MRes in Economics, Sciences Po, January 2026*
 
 Notes on the growth sequence, covering the mathematical preliminaries, the Solow-Swan, Ramsey and Diamond models, the expanding variety and creative destruction models, and growth and development accounting. Most of the content comes from the lectures of [Paul Bouscasse](https://www.paul-bouscasse.com) and the TA sessions of [Kunal Panda](https://sites.google.com/view/panda-kunal/home), with some material drawn from Barro and Sala-i-Martin (2004). The last two chapters are still being written. Corrections and comments are very welcome.
