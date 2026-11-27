@@ -2,6 +2,8 @@
 title: "Notes"
 permalink: /notes/
 author_profile: false
+toc: true
+toc_label: "On this page"
 ---
 
 Here are some of my class notes and class projects. I usually take notes by hand, and I turn them into LaTeX and upload them when I have the time.
