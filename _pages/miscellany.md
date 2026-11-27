@@ -1,7 +1,7 @@
 ---
 title: "Miscellany"
 permalink: /miscellany/
-author_profile: true
+author_profile: false
 ---
 
 <style>
@@ -25,6 +25,19 @@ author_profile: true
 }
 .reading-book > p {
   margin-top: 0.6em;
+}
+.cat-photos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6em;
+  margin: 1em 0 2em;
+}
+.cat-photos img {
+  flex: 1 1 180px;
+  max-width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 6px;
 }
 </style>
 
@@ -106,9 +119,20 @@ I do not have a pet of my own, since I am not financially independent yet. But I
 
 His name literally means melon rind, and it is also what you call someone a fool. He was a stray on my undergraduate campus, and he earned the name by looking exactly as goofy as he does in these photos. He turned out to be one of the smartest cats you could hope to meet. On his second day around the school he had already learned his name and would respond when called, which is a big deal for a cat. I found him an adopter and flew with him to Beijing. He is goofy on the outside and completely unbothered on the inside. He did not hesitate for a second when I put him in the carrier and got on the plane. I still go and see him whenever I am in Beijing.
 
+<div class="cat-photos">
+  <img src="/images/guapi-1.png" alt="Guapi with a paw in the air">
+  <img src="/images/guapi-2.png" alt="Guapi asleep among fallen leaves">
+  <img src="/images/guapi-3.png" alt="Guapi lying on a cardboard box">
+</div>
+
 **乌贼 (Wuzei, "Squid")**
 
 She was a stray on the same campus. She turned up with only one eye and she was still the sweetest girl on it. If she saw you coming from a distance she would greet you with a meow and her tail straight up. In 2025 we noticed that her one remaining eye was infected and took her to the vet, who said it was serious and recommended removing it. But she was an adult cat, and a cat with no sight has almost no chance of surviving outdoors. I became her primary rescuer and managed to raise more than ten thousand yuan, around fourteen hundred dollars. We went to two different hospitals, saw several doctors, travelled to another city, and after two operations she kept her eye. Not long after that I found her an adopter.
+
+<div class="cat-photos">
+  <img src="/images/wuzei-1.png" alt="Wuzei lying on the pavement">
+  <img src="/images/wuzei-2.png" alt="Wuzei rubbing against a leg">
+</div>
 
 ## Other Personal Writing
 
