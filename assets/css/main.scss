@@ -36,3 +36,39 @@
     "layout/archive",
     "layout/sidebar"
 ;
+
+/* ==========================================================================
+   Custom overrides
+   ========================================================================== */
+
+/* Sidebar: one large photo, with no name, bio or links underneath */
+
+.author__avatar {
+  display: block;
+  width: 100%;
+  padding-right: 0;
+}
+
+.author__avatar img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.author__content,
+.author__urls-wrapper {
+  display: none;
+}
+
+@media screen and (min-width: 64em) {
+  .sidebar .author__avatar img {
+    max-width: 100%;
+  }
+}
+
+/* Page titles repeat the navigation, so they are hidden */
+
+.page__title {
+  display: none;
+}
