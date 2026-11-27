@@ -42,6 +42,7 @@ author_profile: false
 </style>
 
 Not everything I care about fits under Research or Notes, and a site made only of those two would be a dull place to visit. So this page is for the rest of it. Books, cats, and writing that has nothing to do with economics.
+{: .page-intro}
 
 ## Reading
 
