@@ -41,34 +41,50 @@
    Custom overrides
    ========================================================================== */
 
-/* Sidebar: one large photo, with no name, bio or links underneath */
-
-.author__avatar {
-  display: block;
-  width: 100%;
-  padding-right: 0;
-}
-
-.author__avatar img {
-  width: 100%;
-  max-width: 100%;
-  height: auto;
-  border-radius: 4px;
-}
-
-.author__content,
-.author__urls-wrapper {
-  display: none;
-}
-
-@media screen and (min-width: 64em) {
-  .sidebar .author__avatar img {
-    max-width: 100%;
-  }
-}
-
 /* Page titles repeat the navigation, so they are hidden */
 
 .page__title {
   display: none;
+}
+
+/* Home page: a large round photo, the name under it, then the introduction */
+
+.home-hero {
+  text-align: center;
+  margin: 1.5em 0 2em;
+}
+
+.home-hero img {
+  display: block;
+  width: 300px;
+  max-width: 70%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 0 auto 1em;
+}
+
+.home-hero h1 {
+  margin: 0;
+  font-size: 2.4em;
+  line-height: 1.2;
+}
+
+.home-intro {
+  max-width: 44em;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.home-intro p {
+  margin-bottom: 1.2em;
+}
+
+@media screen and (max-width: 37.5em) {
+  .home-hero h1 {
+    font-size: 1.8em;
+  }
+  .home-intro {
+    text-align: left;
+  }
 }
