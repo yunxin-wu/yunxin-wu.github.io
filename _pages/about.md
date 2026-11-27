@@ -7,11 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a second-year MRes student in Economics at Sciences Po Paris. I work in applied microeconomics, and I am mainly interested in gender, the family, and how family law shapes women's bargaining power within the household.
-
-Before Sciences Po, I graduated from Sun Yat-sen University with a bachelor's degree in Economics.
-
-My given name Yunxin is pronounced roughly "yoon-shin". If you have trouble reading it, I also go by Yancey.
+I am a second-year MRes student in Economics at Sciences Po Paris. I work in applied microeconomics, and I am mainly interested in gender, the family, and how family law shapes women's bargaining power within the household. Before Sciences Po, I graduated from Sun Yat-sen University with a bachelor's degree in Economics. My given name Yunxin is pronounced roughly "yoon-shin". If you have trouble reading it, I also go by Yancey.
 
 My master's thesis, supervised by [Clément de Chaisemartin](https://sites.google.com/site/clementdechaisemartin/), is on mandatory waiting periods for divorce in South Korea. I also work as a research assistant in gender and development economics.
 
