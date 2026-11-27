@@ -2,6 +2,8 @@
 title: "Miscellany"
 permalink: /miscellany/
 author_profile: false
+toc: true
+toc_label: "On this page"
 ---
 
 <style>
@@ -14,23 +16,46 @@ author_profile: false
 .reading-year[open] > summary {
   margin-bottom: 0.9em;
 }
-.reading-book {
+.reading-book,
+.cat-entry,
+.writing-gate {
   margin: 0 0 0.5em 1.2em;
   border-left: 2px solid #eee;
   padding-left: 0.9em;
 }
-.reading-book > summary {
+.reading-book > summary,
+.cat-entry > summary,
+.writing-gate > summary {
   cursor: pointer;
   font-weight: 600;
 }
-.reading-book > p {
+.reading-book > p,
+.cat-entry > p,
+.writing-gate > p {
   margin-top: 0.6em;
+}
+.cat-entry {
+  margin-left: 0;
+  border-left: none;
+  padding-left: 0;
+}
+.cat-entry > summary {
+  font-size: 1.05em;
+}
+.writing-gate {
+  margin-left: 0;
+  border-left: none;
+  padding-left: 0;
+}
+.writing-gate .writing-gate {
+  margin-left: 1.2em;
+  margin-top: 0.8em;
 }
 .cat-photos {
   display: flex;
   flex-wrap: wrap;
   gap: 0.6em;
-  margin: 1em 0 2em;
+  margin: 0.8em 0 2em;
 }
 .cat-photos img {
   flex: 1 1 180px;
@@ -116,9 +141,12 @@ Pure entertainment, this one. I became a huge fan of the TV series and went to r
 
 I do not have a pet of my own, since I am not financially independent yet. But I love cats, and I have volunteered with animal protection associations both in China and in Paris. This is still the thing I am proudest of, and I will take any excuse to bring it up.
 
-**瓜皮 (Guapi)**
+<details class="cat-entry" markdown="1">
+<summary>瓜皮 (Guapi)</summary>
 
 His name literally means melon rind, and it is also what you call someone a fool. He was a stray on my undergraduate campus, and he earned the name by looking exactly as goofy as he does in these photos. He turned out to be one of the smartest cats you could hope to meet. On his second day around the school he had already learned his name and would respond when called, which is a big deal for a cat. I found him an adopter and flew with him to Beijing. He is goofy on the outside and completely unbothered on the inside. He did not hesitate for a second when I put him in the carrier and got on the plane. I still go and see him whenever I am in Beijing.
+
+</details>
 
 <div class="cat-photos">
   <img src="/images/guapi-1.png" alt="Guapi with a paw in the air">
@@ -126,9 +154,12 @@ His name literally means melon rind, and it is also what you call someone a fool
   <img src="/images/guapi-3.png" alt="Guapi lying on a cardboard box">
 </div>
 
-**乌贼 (Wuzei, "Squid")**
+<details class="cat-entry" markdown="1">
+<summary>乌贼 (Wuzei, "Squid")</summary>
 
 She was a stray on the same campus. She turned up with only one eye and she was still the sweetest girl on it. If she saw you coming from a distance she would greet you with a meow and her tail straight up. In 2025 we noticed that her one remaining eye was infected and took her to the vet, who said it was serious and recommended removing it. But she was an adult cat, and a cat with no sight has almost no chance of surviving outdoors. I became her primary rescuer and managed to raise more than ten thousand yuan, around fourteen hundred dollars. We went to two different hospitals, saw several doctors, travelled to another city, and after two operations she kept her eye. Not long after that I found her an adopter.
+
+</details>
 
 <div class="cat-photos">
   <img src="/images/wuzei-1.png" alt="Wuzei lying on the pavement">
@@ -137,4 +168,18 @@ She was a stray on the same campus. She turned up with only one eye and she was 
 
 ## Other Personal Writing
 
-I write a fair amount about my own experiences and opinions too. Most of it is in Chinese, and I will translate some of it into English when I have the time.
+<details class="writing-gate" markdown="1">
+<summary>I write about my own life and opinions too. Are you sure you want to read that?</summary>
+
+Fair warning. It is very personal and very biased.
+
+<details class="writing-gate" markdown="1">
+<summary>Really sure?</summary>
+
+Sorry, there is nothing here yet :P
+
+Most of it is in Chinese. I will translate some of it and put it up when I have the time.
+
+</details>
+
+</details>
