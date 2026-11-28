@@ -48,6 +48,16 @@
   --global-text-color-light: #6b6b6b;
 }
 
+/* Text size. The template scales the whole page up to 18px on anything wider
+   than a phone, which reads large next to most academic sites. Change the
+   16px below if you want it bigger or smaller. */
+
+@media screen and (min-width: 48em) {
+  html {
+    font-size: 16px;
+  }
+}
+
 /* Page width.
    The template reserves about a sixth of the page for a right sidebar that this
    site does not use, which left the text in a narrow column. The reserved space
