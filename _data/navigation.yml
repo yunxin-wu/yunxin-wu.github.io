@@ -15,7 +15,7 @@ main:
     url: /notes/
 
   - title: "CV"
-    url: /files/cv.pdf
+    url: /cv/
 
   - title: "Miscellany"
     url: /miscellany/
