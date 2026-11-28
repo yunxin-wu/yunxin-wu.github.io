@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 <div class="home-hero">
-  <img src="/images/profile.png" alt="Yunxin (Yancey) WU">
+  <img src="/images/profile.jpg" alt="Yunxin (Yancey) WU">
   <h1>Yunxin (Yancey) WU</h1>
 </div>
 
