@@ -2,6 +2,8 @@
 title: "Research"
 permalink: /research/
 author_profile: false
+toc: true
+toc_label: "On this page"
 ---
 
 ## Work in Progress
