@@ -149,9 +149,9 @@ His name literally means melon rind, and it is also what you call someone a fool
 </details>
 
 <div class="cat-photos">
-  <img src="/images/guapi-1.png" alt="Guapi with a paw in the air">
-  <img src="/images/guapi-2.png" alt="Guapi asleep among fallen leaves">
-  <img src="/images/guapi-3.png" alt="Guapi lying on a cardboard box">
+  <img src="/images/guapi-1.jpg" alt="Guapi with a paw in the air">
+  <img src="/images/guapi-2.jpg" alt="Guapi asleep among fallen leaves">
+  <img src="/images/guapi-3.jpg" alt="Guapi lying on a cardboard box">
 </div>
 
 <details class="cat-entry" markdown="1">
@@ -162,8 +162,8 @@ She was a stray on the same campus. She turned up with only one eye and she was 
 </details>
 
 <div class="cat-photos">
-  <img src="/images/wuzei-1.png" alt="Wuzei lying on the pavement">
-  <img src="/images/wuzei-2.png" alt="Wuzei rubbing against a leg">
+  <img src="/images/wuzei-1.jpg" alt="Wuzei lying on the pavement">
+  <img src="/images/wuzei-2.jpg" alt="Wuzei rubbing against a leg">
 </div>
 
 ## Other Personal Writing
