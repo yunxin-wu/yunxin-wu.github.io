@@ -22,7 +22,7 @@ repository               : "yunxin-wu/yunxin-wu.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "profile.jpg"
   name             : "Yunxin (Yancey) WU"
   pronouns         : # example: "she/her"  
   bio              : "MRes student in Economics, Sciences Po Paris. Gender, family and applied microeconomics."
@@ -142,7 +142,7 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 : og-image.png   # Social media default site image (lives in /images/)
+og_image                 : profile.jpg   # Shown when a link to the site is shared (lives in /images/)
 og_description           :  # Social media default site image description
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
