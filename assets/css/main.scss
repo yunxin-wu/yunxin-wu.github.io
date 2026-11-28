@@ -48,6 +48,32 @@
   --global-text-color-light: #6b6b6b;
 }
 
+/* Page width.
+   The template reserves about a sixth of the page for a right sidebar that this
+   site does not use, which left the text in a narrow column. The reserved space
+   is removed here and the whole thing is widened. Change 56em to taste. */
+
+@media screen and (min-width: 48em) {
+  #main,
+  .masthead__inner-wrap {
+    max-width: 56em;
+  }
+
+  .page {
+    width: 100%;
+    float: none;
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+@media screen and (min-width: 80em) {
+  #main,
+  .masthead__inner-wrap {
+    max-width: 56em;
+  }
+}
+
 /* A serif face for the reading text, with the top bar left in sans */
 
 .page__content,
@@ -99,6 +125,34 @@
 
 .page__title {
   display: none;
+}
+
+/* CV page: the download link, then the PDF itself */
+
+.cv-download {
+  margin-bottom: 1.2em;
+  font-weight: 600;
+}
+
+.pdf-frame {
+  display: block;
+  width: 100%;
+  height: 80vh;
+  min-height: 520px;
+  border: 1px solid var(--global-border-color, #e5e6e7);
+  border-radius: 4px;
+}
+
+.pdf-fallback {
+  padding: 2em;
+  text-align: center;
+}
+
+@media screen and (max-width: 48em) {
+  .pdf-frame {
+    height: 60vh;
+    min-height: 360px;
+  }
 }
 
 /* Table of contents: a column of small dashes that opens on hover */
