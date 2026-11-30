@@ -3,11 +3,11 @@
 # Changing the order here will adjust the order and you can also add additional
 # links. Removing a link prevents it from showing in the header, but does not
 # prevent it from being included in the site.
+#
+# There is no Home entry on purpose: the name on the left of the bar is itself
+# a link back to the home page.
 
 main:
-  - title: "Home"
-    url: /
-
   - title: "Research"
     url: /research/
 
